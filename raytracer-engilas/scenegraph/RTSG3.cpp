@@ -1251,7 +1251,7 @@ f 2/1/6 6/2/6 7/3/6 3/4/6
         glBindVertexArray(0);
 
         glfwSwapBuffers(window);
-        usleep(50000);
+        usleep(40000);
         frames++;
         fpsTimer += deltaTime;
         if (fpsTimer >= 1.0) {
